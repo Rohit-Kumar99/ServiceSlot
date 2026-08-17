@@ -1,0 +1,15 @@
+{
+  "name": "serviceslot-backend",
+  "version": "1.0.0",
+  "description": "ServiceSlot API - Service center appointment and queue management",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/seed/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
